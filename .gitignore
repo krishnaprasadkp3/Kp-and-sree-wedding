@@ -1,0 +1,10 @@
+.DS_Store
+*.psd
+
+# Earlier artwork kept locally but not used by the website
+assets/couple-watercolor.jpeg
+assets/couple-walking-watercolor.jpg
+assets/evening-reception.jpg
+assets/guruvayoor-couple-banner.jpg
+assets/guruvayoor-couple-banner.png
+assets/guruvayoor-temple.svg
